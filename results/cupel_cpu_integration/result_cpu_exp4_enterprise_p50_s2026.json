@@ -1,0 +1,45 @@
+{
+  "provenance": "cpu_tensor_integration_test",
+  "backend": "cpu_integration_test",
+  "regime": "exp4_enterprise",
+  "enable_declass": true,
+  "p_conf_pct": 50,
+  "measured_queries": 60,
+  "hooks_installed": true,
+  "shared_cache_ephemeral_invariant_ok": true,
+  "model_runner_stats": {
+    "path1_exact_blocks": 162,
+    "path2_selective_15pct_blocks": 38,
+    "path3_declass_50pct_blocks": 26,
+    "fallback_full_prefill_blocks": 218,
+    "checkpoints_passed": 699,
+    "checkpoints_revoked": 0
+  },
+  "pakm_stats": {
+    "direct_exact_hits": 162,
+    "direct_approx_path2_hits": 38,
+    "declass_path3_admitted": 26,
+    "declass_wal_fail_closed": 0,
+    "full_prefill_fallbacks": 218,
+    "revocations_triggered": 1,
+    "stale_egress_blocked": 0,
+    "denied_quota_exhausted": 0,
+    "denied_non_exact_prefix": 50,
+    "denied_multi_source_or_gt_768": 0,
+    "denied_owner_opt_out": 0,
+    "compute_barriers_completed": 1,
+    "scrub_batches_completed": 1
+  },
+  "live_revocation_report": {
+    "domain": "dom_conf",
+    "new_epoch": 1,
+    "affected_requests": 30,
+    "enqueue_stopped_ms": 0.0477,
+    "compute_halted_ms": 0.0148,
+    "scrub_complete_ms": 2.2349,
+    "scrubbed_requests": 30,
+    "wait_scrub": true
+  },
+  "wall_seconds": 0.171,
+  "raw_trace_file": "results/cupel_cpu_integration/per_query_traces_cpu_exp4_enterprise_p50_s2026.jsonl"
+}

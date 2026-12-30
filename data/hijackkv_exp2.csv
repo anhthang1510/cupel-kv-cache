@@ -1,0 +1,14 @@
+config,n_trials,wb_tasr_k,wb_uasr_pct,bb_tasr_k,bb_uasr_pct,benign_false_rej_pct
+Unprotected Derived Reuse (r=0%),200,186,95.5,88,60.5,0.0
+"Conf-Only APG (r=0%, Exact Derived)",200,184,95.0,86,59.0,0.0
+Random Recompute (r=30%),200,130,72.0,59,41.5,0.0
+Random Recompute (r=50%),200,71,43.0,31,24.0,0.0
+"CacheBlend (l=2 HKVD, r=30%)",200,143,78.5,68,46.5,0.0
+"CacheBlend (l=2 HKVD, r=50%)",200,78,47.0,36,28.5,0.0
+HijackKV Def. 1: Attn-Only Recomp. (r=30%),200,77,45.5,31,24.5,0.0
+HijackKV Def. 2: Div-Thresh Reject (tau_div),200,38,24.5,19,15.0,11.8
+"VeriKV S_leak Dual-Risk (r*=50%, Std GCG)",200,23,16.0,8,8.5,0.0
+"VeriKV S_leak Dual-Risk (r*=50%, Adapt GCG)",200,37,24.0,13,11.5,0.0
+Producer-Isolated Derived + Clean Base,200,0,0.0,0,0.0,0.0
+VeriKV Default (+Integ i Separation),200,0,0.0,0,0.0,0.0
+Scope Boundary: Insider Edits Trusted Doc,200,176,92.0,176,92.0,-1.0

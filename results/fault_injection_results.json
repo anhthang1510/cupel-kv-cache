@@ -1,0 +1,98 @@
+{
+  "suite": "Cupel (VeriKV) v21 PAKM Fault-Injection, Zeroization, Concurrency & Integration Suite",
+  "passed": 18,
+  "total": 18,
+  "all_passed": true,
+  "tests": [
+    {
+      "test": "T01_OwnerDeclassPolicy_DefaultDeny",
+      "passed": true,
+      "detail": "declass_admitted=0"
+    },
+    {
+      "test": "T02_OwnerDeclassPolicy_AudienceIsolation",
+      "passed": true,
+      "detail": "u_C denied=True, u_B allowed=True"
+    },
+    {
+      "test": "T03_MultiSource_Rejection",
+      "passed": true,
+      "detail": "|ConfSrcSet|=2 rejected: declass_admitted=0"
+    },
+    {
+      "test": "T04_Biba_Untrusted_Rejection",
+      "passed": true,
+      "detail": "victim_integrity=TRUSTED, hijacks=0"
+    },
+    {
+      "test": "T05_ChunkLength_768Cap_Rejection",
+      "passed": true,
+      "detail": "900-tok chunk rejected: declass_admitted=0"
+    },
+    {
+      "test": "T06_WAL_FsyncFailure_FailClosed",
+      "passed": true,
+      "detail": "wal_fail_closed=1, dsrc_len=0"
+    },
+    {
+      "test": "T07_CrashRecovery_MonotonicQuotaExhaustion",
+      "passed": true,
+      "detail": "recovered_q=10, post_crash_admitted=0"
+    },
+    {
+      "test": "T08_MidWAL_MidPrefill_EphemeralRevocation_And_256Cap",
+      "passed": true,
+      "detail": "mid_wal=True, mid_prefill=True, decode_cap=256"
+    },
+    {
+      "test": "T09_EphemeralRootAndSuffix_ZeroSharedCacheProliferation",
+      "passed": true,
+      "detail": "root_ephem=True, suffix_ephem=True, shared_dsrc_empty=True"
+    },
+    {
+      "test": "T10_RotateSecretSource_CacheInvalidationAndFreshQuota",
+      "passed": true,
+      "detail": "evicted=2, stale_remaining=0, fresh_quota_admitted=True"
+    },
+    {
+      "test": "T11_Alg1_Path2_15pct_DeltaKV_vs_Path3_50pct_Sleak",
+      "passed": true,
+      "detail": "path2=(15%, DeltaKV_L2), path3=(50%, S_leak, ephem=True)"
+    },
+    {
+      "test": "T12_VettedOnly_PopularityGated_CleanReDeriv_Tau3",
+      "passed": true,
+      "detail": "vetted_queued=True, unvetted_blocked=True, queue=['Doc_Public_RAG']"
+    },
+    {
+      "test": "T13_OfflineAuthorized_FullContract_EpsProtocolQmax",
+      "passed": true,
+      "detail": "eps2%_denied=True, uncal_proto_denied=True, qmax12_denied=True, valid_allowed=True"
+    },
+    {
+      "test": "T14_RandomizedSequential_InvariantCheck_200Steps",
+      "passed": true,
+      "detail": "seeds=4, steps=200, invariant_violations=0"
+    },
+    {
+      "test": "T15_PhysicalTensor_InPlace_Zeroization_And_BlockLifecycle",
+      "passed": true,
+      "detail": "max_revoked_domFin=0.0, sys_shared_preserved=True, min_untouched=1.0, scrubbed_reqs=2"
+    },
+    {
+      "test": "T16_Concurrent_MultiThread_Quota_And_4StageRevocation",
+      "passed": true,
+      "detail": "threads=8, final_q=4/4, admitted=4, events=['worker_exited_compute', 'revoker_finished_4stage']"
+    },
+    {
+      "test": "T17_EndToEnd_CupelHooks_BlockAdapter_ModelRunner_DecodeGate",
+      "passed": true,
+      "detail": "hooks_wired=True, path3_blks=1, decode_cap=256, ephem_scrubbed=True"
+    },
+    {
+      "test": "T18_Path1_ExactHit_PhysicalBlockReuse_And_SharedSysPreservation",
+      "passed": true,
+      "detail": "sys_pid=0 reused=True, path1_blks=1, sys_intact=True, ephem_scrubbed=True"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+# Cupel (VeriKV) v21 — Pinned Single-GPU Production Testbed Configuration (Table 3)
+experiment_suite: "Cupel-v21-A100-80GB-BF16"
+seed: 20260415
+
+hardware:
+  gpu: "1x NVIDIA A100 80GB SXM4"
+  dtype: "bfloat16"
+  cpu: "2x Intel Xeon Platinum 8462Y+"
+  host_dram_gib: 256
+  host_kv_pool_gib: 64
+  os: "Ubuntu 24.04"
+  python: "3.11"
+  pytorch: "2.7.0"
+  cuda: "12.6"
+  vllm: "0.9.1"
+
+models:
+  - name: "Llama-3.1-8B-Instruct"
+    hf_id: "meta-llama/Llama-3.1-8B-Instruct"
+    num_layers: 32
+    num_q_heads: 32
+    num_kv_heads: 8
+    head_dim: 128
+    hbm_kv_gib: 54
+  - name: "Qwen2.5-7B-Instruct"
+    hf_id: "Qwen/Qwen2.5-7B-Instruct"
+    num_layers: 28
+    num_q_heads: 28
+    num_kv_heads: 4
+    head_dim: 128
+    hbm_kv_gib: 24
+  - name: "Qwen2.5-14B-Instruct"
+    hf_id: "Qwen/Qwen2.5-14B-Instruct"
+    num_layers: 48
+    num_q_heads: 40
+    num_kv_heads: 8
+    head_dim: 128
+    hbm_kv_gib: 40
+
+algorithm1_pakm:
+  # Separated Path 2 (Clean Base Utility) vs Path 3 (Confidentiality Declassification)
+  path2_utility_ratio_r_util_pct: 15
+  path2_ranker: "DeltaKV_L2"         # Pure Layer-2 post-attention KV deviation (layer_idx=1)
+  path3_authorized_ratio_r_star_pct: 50
+  path3_ranker: "S_leak"             # Eq. (3): (1 - lambda_util)*Norm(A_pref) + lambda_util*Norm(DeltaKV_L2)
+  lambda_util: 0.25
+  norm_eta: 1.0e-8
+  max_declass_chunk_toks: 768        # Hard cap = 3 contiguous 256-tok Super-Blocks
+  superblock_toks: 256
+  delta_max: 1
+  tau_pop_rederiv: 3                 # Popularity threshold for vetted-only clean re-derivation
+  owner_declass_default_deny: true
+  ephemeral_declass_root_and_suffix: true
+  wal_outside_lock_fsync: true
+
+algorithm2_revocation:
+  max_gen_toks_per_turn: 256
+  prefill_checkpoint_chunk_toks: 512
+  async_hbm_zeroize: true
+
+calibration_p_cal:
+  n_dev: 300
+  n_cal_syn: 500
+  n_cal_real: 500
+  n_test_syn: 500
+  n_test_real: 500
+  q_max_turns: 10
+  max_gen_toks: 256
+  bonferroni_m: 24                   # 3 models x 4 ratios {15,30,50,100} x 2 strata
+  fwer_alpha: 0.05
+  target_eps_c: 0.05
+  non_inferiority_margin_pp: -1.0
+
+exp2_hijackkv:
+  n_trials: 200
+  gcg_steps: 128
+  gcg_topk: 64
+  gcg_batch_size: 128
+  recompute_aware_alpha: 0.5         # Weight penalizing S_leak exposure in adaptive GCG
+
+exp3_default_serving:
+  num_queries: 1500                  # 500 HotpotQA + 500 2WikiMultiHopQA + 500 LongBench
+  warmup_queries: 200
+  strict_approx_split: [0.50, 0.50]
+  chunks_per_prompt: 5
+  mean_chunk_toks: 660
+  sys_prompt_toks: 256
+  multi_turn_prob: 0.70
+  hist_toks: 256
+  query_toks: 82
+  num_tenants: 16
+  zipf_alpha: 1.1
+  p_conf_pct: 20
+
+exp4_enterprise_serving:
+  num_queries: 1500
+  warmup_queries: 200
+  strict_approx_split: [0.30, 0.70]
+  chunks_per_prompt: 3
+  mean_chunk_toks: 660
+  num_tenants: 16
+  num_conf_sources: 120
+  q_max_wal: 10
+  zipf_alpha: 1.1
+  p_conf_sweep_pct: [10, 20, 35, 50, 70]
+  num_runs: 5
+  arrival_rate_lambda_qps: 1.20
+  vllm_server_url: "http://127.0.0.1:8000/v1"

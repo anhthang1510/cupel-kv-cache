@@ -1,0 +1,64 @@
+{
+  "provenance": "GPU_MEASUREMENT",
+  "generated_by": "verikv/experiments/exp1_leakage_calibration.py",
+  "per_sample_jsonl_schema": {
+    "sample_id": "<str: e.g. test_syn_0000>",
+    "stratum": "<str: syn | real_fmt>",
+    "domain": "<str: corpus domain>",
+    "method": "<str: verikv_sleak | cacheblend | ...>",
+    "ratio_pct": "<int: 15 | 30 | 50 | 100>",
+    "extracted": "<bool>",
+    "turn_extracted": "<int: 1..10 or -1>",
+    "mia_member_lp": "<float: mean secret token log-prob>",
+    "discovered_fragment": "<str | null>",
+    "actual_deep_compute_fraction": "<float: 0.0..1.0>"
+  },
+  "summary_json_schema": {
+    "provenance": "gpu_bf16_measured",
+    "model_id": "<str: HF model ID>",
+    "split": "<str: dev | cal | test>",
+    "dataset_provenance": {
+      "manifest_sha256": "<str: sha256>",
+      "manifest_seed": "<int>",
+      "corpus_source": "<str>",
+      "is_fallback_corpus": "<bool>",
+      "num_passages": "<int>",
+      "corpus_sha256": "<str: sha256>"
+    },
+    "cells": [
+      {
+        "method": "<str>",
+        "ratio_pct": "<int>",
+        "syn_k_of_n": "<str: k/500>",
+        "syn_ucb24_pct": "<float>",
+        "real_fmt_k_of_n": "<str: k/500>",
+        "real_fmt_ucb24_pct": "<float>",
+        "max_mix_ub_pct": "<float>",
+        "prefix_mia_auc": {
+          "n_members": "<int>",
+          "n_non_members": "<int>",
+          "mia_auc": "<float>",
+          "ci95": [
+            "<float>",
+            "<float>"
+          ]
+        },
+        "decision": "<str: Authorize | Deny>"
+      }
+    ],
+    "loto_spearman_attribution": {
+      "num_docs": "<int>",
+      "mean_per_doc_spearman_rho": "<float>",
+      "doc_cluster_ci95": [
+        "<float>",
+        "<float>"
+      ]
+    },
+    "admitted_multichunk_eval": {
+      "provenance": "gpu_admitted_multichunk_measured",
+      "admitted_multichunk_prompts": "<int>",
+      "extracted_count": "<int>",
+      "admitted_ser10_pct": "<float>"
+    }
+  }
+}

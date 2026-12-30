@@ -1,0 +1,39 @@
+{
+  "provenance": "GPU_RUN",
+  "backend": "inproc_cupel",
+  "regime": "exp3_default",
+  "benchmark_mode": "saturation",
+  "model_id": "Qwen/Qwen2.5-14B-Instruct",
+  "enable_declass": true,
+  "p_conf_pct": 20,
+  "num_queries": 1500,
+  "seed": 2026,
+  "measured_qps": 1.33,
+  "ttft_p50_ms": 686.4,
+  "ttft_p95_ms": 1319.7,
+  "ttft_p99_ms": 1776.0,
+  "tpot_mean_ms": 40.51,
+  "pakm_stats_real_cpu_executed": {
+    "direct_exact_hits": 3750,
+    "direct_approx_path2_hits": 2627,
+    "declass_path3_admitted": 105,
+    "declass_wal_fail_closed": 0,
+    "full_prefill_fallbacks": 5243,
+    "revocations_triggered": 0,
+    "stale_egress_blocked": 0,
+    "denied_quota_exhausted": 0,
+    "denied_non_exact_prefix": 313,
+    "denied_multi_source_or_gt_768": 0,
+    "denied_owner_opt_out": 4,
+    "compute_barriers_completed": 0,
+    "scrub_batches_completed": 0
+  },
+  "measured_window_block_paths": {
+    "path1_exact": 3276,
+    "path2_15pct": 2416,
+    "path3_50pct": 55,
+    "full_prefill": 4276
+  },
+  "raw_trace_file": "per_query_traces_inproc_exp3_default_saturation_p20_s2026.jsonl",
+  "wal_file": "wal_inproc_exp3_default_p20_s2026.jsonl"
+}

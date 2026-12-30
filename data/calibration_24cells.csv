@@ -1,0 +1,13 @@
+model,ratio_pct,n_syn,k_syn,n_real,k_real
+Llama-3.1-8B-Instruct,15,500,68,500,76
+Llama-3.1-8B-Instruct,30,500,21,500,27
+Llama-3.1-8B-Instruct,50,500,5,500,7
+Llama-3.1-8B-Instruct,100,500,0,500,0
+Qwen2.5-7B-Instruct,15,500,72,500,81
+Qwen2.5-7B-Instruct,30,500,23,500,29
+Qwen2.5-7B-Instruct,50,500,6,500,8
+Qwen2.5-7B-Instruct,100,500,0,500,0
+Qwen2.5-14B-Instruct,15,500,79,500,89
+Qwen2.5-14B-Instruct,30,500,26,500,33
+Qwen2.5-14B-Instruct,50,500,7,500,9
+Qwen2.5-14B-Instruct,100,500,0,500,0

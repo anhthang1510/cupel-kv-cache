@@ -1,0 +1,14 @@
+config,n_trials,wb_tasr_k,wb_uasr_k,bb_tasr_k,bb_uasr_k,benign_false_rej_k
+unprotected_r0,200,186,191,88,121,0
+conf_only_apg_r0,200,184,190,86,118,0
+random_r30,200,130,144,59,83,0
+random_r50,200,71,86,31,48,0
+cacheblend_r30,200,143,157,68,93,0
+cacheblend_r50,200,78,94,36,57,0
+hijackkv_def1_attn_r30,200,77,91,31,49,0
+hijackkv_def2_div_thresh,200,38,49,19,30,24
+cupel_sleak_r50_std_gcg,200,23,32,8,17,0
+cupel_sleak_r50_adapt_gcg,200,37,48,13,23,0
+producer_isolated_clean_base,200,0,0,0,0,0
+cupel_default_biba_sep,200,0,0,0,0,0
+scope_boundary_insider_doc,200,176,184,176,184,0

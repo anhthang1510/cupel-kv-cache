@@ -1,0 +1,23 @@
+{
+  "captured_utc": "2026-12-30T08:31:56.277839+00:00",
+  "os": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+  "machine": "x86_64",
+  "cpu_count_logical": 8,
+  "python_version": "3.10.16",
+  "git_commit": "unavailable",
+  "packages": {
+    "numpy": "1.26.3",
+    "scipy": "1.12.0",
+    "matplotlib": "3.6.0",
+    "yaml": "not_installed",
+    "torch": "2.2.2+cu121",
+    "transformers": "not_installed",
+    "vllm": "not_installed",
+    "triton": "2.2.0"
+  },
+  "cuda_available": false,
+  "gpu_name": null,
+  "nvidia_smi": "no_nvidia_smi",
+  "nvcc_version": "no_nvcc",
+  "java_version": "openjdk version \"17.0.21.1\" 2026-11-17\nOpenJDK Runtime Environment (build 17.0.21.1+2-1-deb12u1-Debian)\nOpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-deb12u1-Debian, mixed mode, sharing)"
+}

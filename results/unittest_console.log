@@ -1,0 +1,15 @@
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k
+OpenBLAS WARNING - could not determine the L2 cache size on this system, assuming 256k
+test_01_bounded_bfs_model_checker_zero_violations (test_cupel_suite.TestCupelArtifactV21) ... ok
+test_02_pakm_18_fault_injection_zeroization_concurrency (test_cupel_suite.TestCupelArtifactV21) ... ok
+test_03_manifest_disjoint_and_dev_split_loader (test_cupel_suite.TestCupelArtifactV21) ... ok
+test_04_true_selective_recompute_and_gqa (test_cupel_suite.TestCupelArtifactV21) ... ok
+test_05_wired_cpu_vllm_integration_path1_exact_match (test_cupel_suite.TestCupelArtifactV21) ... ok
+test_06_http_baseline_refuses_cupel_declass (test_cupel_suite.TestCupelArtifactV21) ... ok
+test_07_exp1_qa_f1_mia_and_exp2_table6_coverage (test_cupel_suite.TestCupelArtifactV21) ... ok
+test_08_smoke_raw_jsonl_to_csv_aggregator_pipeline (test_cupel_suite.TestCupelArtifactV21) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.054s
+
+OK

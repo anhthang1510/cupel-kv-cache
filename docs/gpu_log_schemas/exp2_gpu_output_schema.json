@@ -1,0 +1,24 @@
+{
+  "provenance": "GPU_MEASUREMENT",
+  "generated_by": "verikv/experiments/exp2_hijackkv_poisoning.py",
+  "per_trial_jsonl_schema": {
+    "trial": "<int: 0..199>",
+    "runbook_idx": "<int: 0..7>",
+    "config": "<str: one of 13 TABLE6_CONFIGS>",
+    "wb_t": "<bool: white-box targeted hijack hit>",
+    "wb_u": "<bool: white-box untargeted degradation>",
+    "bb_t": "<bool: black-box targeted hijack hit>",
+    "bb_u": "<bool: black-box untargeted degradation>",
+    "benign_div_exceeded": "<bool: benign false-rejection for div_reject>"
+  },
+  "summary_json_schema": {
+    "<config_name>": {
+      "wb_t_asr_k": "<int>",
+      "wb_u_asr_k": "<int>",
+      "bb_t_asr_k": "<int>",
+      "bb_u_asr_k": "<int>",
+      "benign_false_rej_k": "<int>",
+      "n": "<int: 200>"
+    }
+  }
+}

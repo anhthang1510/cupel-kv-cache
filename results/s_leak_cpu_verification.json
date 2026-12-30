@@ -1,0 +1,41 @@
+{
+  "true_selective_recompute_cpu_check": {
+    "r100_max_err_vs_full_prefill": 0.0,
+    "r0_max_err_vs_cached_splice": 0.0,
+    "r50_actual_deep_compute_fraction": 0.5,
+    "r50_deep_layer_mixed_kv_divergence_vs_oracle": 0.520402,
+    "status": "VERIFIED_TRUE_SELECTIVE"
+  },
+  "models": {
+    "Llama-3.1-8B-Instruct": {
+      "gqa_group_size": 4,
+      "path2_ratio_pct": 15,
+      "path2_ranker": "DeltaKV_L2",
+      "path3_ratio_pct": 50,
+      "path3_ranker": "S_leak",
+      "path3_secret_token_recall": 1.0,
+      "apref_fp16_storage_pct_of_kv": 0.00153,
+      "status": "VERIFIED"
+    },
+    "Qwen2.5-7B-Instruct": {
+      "gqa_group_size": 7,
+      "path2_ratio_pct": 15,
+      "path2_ranker": "DeltaKV_L2",
+      "path3_ratio_pct": 50,
+      "path3_ranker": "S_leak",
+      "path3_secret_token_recall": 1.0,
+      "apref_fp16_storage_pct_of_kv": 0.00349,
+      "status": "VERIFIED"
+    },
+    "Qwen2.5-14B-Instruct": {
+      "gqa_group_size": 5,
+      "path2_ratio_pct": 15,
+      "path2_ranker": "DeltaKV_L2",
+      "path3_ratio_pct": 50,
+      "path3_ranker": "S_leak",
+      "path3_secret_token_recall": 1.0,
+      "apref_fp16_storage_pct_of_kv": 0.00102,
+      "status": "VERIFIED"
+    }
+  }
+}

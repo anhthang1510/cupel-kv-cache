@@ -1,0 +1,40 @@
+{
+  "pipeline_version": "Cupel-v21-Trace-Validator-Aggregator",
+  "smoke_logs_provenance": "RUN_A100_GPU",
+  "manifest_audit": {
+    "manifest_path": "dataset_manifest.json",
+    "total_unique_ids": 2300,
+    "sha256_recorded": "349817be3288c6a90c9275c261401c1f2ff5c77ada38aba2147e3657915c8315",
+    "sha256_computed_compact": "349817be3288c6a90c9275c261401c1f2ff5c77ada38aba2147e3657915c8315",
+    "disjoint_ok": true
+  },
+  "exp1_smoke_aggregation": {
+    "files_checked": 1,
+    "records_validated": 80,
+    "paired_mcnemar_rows_written": 40,
+    "validation_errors": [],
+    "outputs": [
+      "aggregated_exp1_cells.csv",
+      "aggregated_exp1_paired_sleak_vs_attnv.csv"
+    ]
+  },
+  "exp2_smoke_aggregation": {
+    "records_validated": 104,
+    "configs_aggregated": 13,
+    "validation_errors": [],
+    "output_csv": "aggregated_hijackkv_exp2.csv"
+  },
+  "exp34_smoke_aggregation": {
+    "files_checked": 1,
+    "records_validated": 20,
+    "validation_errors": [],
+    "output_csv": "aggregated_exp34_serving_summary.csv"
+  },
+  "real_cpu_revocation_log_validation": {
+    "file": "cpu_revocation_latency.jsonl",
+    "records_validated": 60,
+    "validation_errors": []
+  },
+  "total_validation_errors": 0,
+  "status": "PASS"
+}

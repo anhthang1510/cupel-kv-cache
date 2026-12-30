@@ -1,0 +1,40 @@
+{
+  "provenance": "GPU_MEASUREMENT",
+  "generated_by": "verikv/experiments/exp3_exp4_vllm_serving.py (--backend inproc_cupel)",
+  "per_query_jsonl_schema": {
+    "query_id": "<int>",
+    "mode": "<str: Strict | Approx>",
+    "physical_block_ids": [
+      "<int: genuine allocator physical block IDs>"
+    ],
+    "paths": [
+      "<str: exact_hit | path2_clean_approx | path3_declass | full_prefill>"
+    ],
+    "recompute_ratios": [
+      "<int: 0 | 15 | 50 | 100>"
+    ],
+    "effective_compute_fraction": "<float: 0.0..1.0>",
+    "ttft_ms": "<float: measured time-to-first-token ms>",
+    "tpot_ms": "<float: measured time-per-output-token ms>",
+    "gen_toks": "<int: decoded tokens>"
+  },
+  "summary_json_schema": {
+    "provenance": "gpu_inproc_cupel_vllm_measured",
+    "backend": "inproc_cupel",
+    "regime": "<str: exp3_default | exp4_enterprise>",
+    "benchmark_mode": "<str: saturation | fixed_lambda>",
+    "model_id": "<str>",
+    "enable_declass": "<bool>",
+    "p_conf_pct": "<int>",
+    "num_queries": "<int>",
+    "seed": "<int>",
+    "measured_qps": "<float>",
+    "ttft_p50_ms": "<float>",
+    "ttft_p95_ms": "<float>",
+    "ttft_p99_ms": "<float>",
+    "tpot_mean_ms": "<float>",
+    "pakm_stats": "<dict: PAKMRuntime counters>",
+    "model_runner_stats": "<dict: CupelModelRunnerHook counters (path1_exact_blocks == direct_exact_hits)>",
+    "raw_trace_file": "<str: relative path to JSONL>"
+  }
+}

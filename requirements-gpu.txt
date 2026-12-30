@@ -1,0 +1,11 @@
+# Pinned Single-GPU A100 80GB BF16 Stack (Table 3)
+torch==2.7.0
+vllm==0.9.1
+transformers>=4.49.0
+triton>=3.2.0
+accelerate>=1.3.0
+aiohttp>=3.10.0
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
+PyYAML>=6.0

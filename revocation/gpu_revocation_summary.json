@@ -1,0 +1,27 @@
+{
+  "provenance": "GPU_RUN",
+  "device": "cuda:0",
+  "by_concurrency": {
+    "concurrent_8": {
+      "enqueue_stopped_p50_ms": 0.0749,
+      "enqueue_stopped_p95_ms": 0.1208,
+      "enqueue_stopped_p99_ms": 0.1424,
+      "compute_halted_max_ms": 74.28,
+      "scrub_complete_p50_ms": 0.4087
+    },
+    "concurrent_32": {
+      "enqueue_stopped_p50_ms": 0.1258,
+      "enqueue_stopped_p95_ms": 0.2372,
+      "enqueue_stopped_p99_ms": 0.2582,
+      "compute_halted_max_ms": 75.87,
+      "scrub_complete_p50_ms": 0.6361
+    },
+    "concurrent_128": {
+      "enqueue_stopped_p50_ms": 0.3187,
+      "enqueue_stopped_p95_ms": 0.4601,
+      "enqueue_stopped_p99_ms": 0.4672,
+      "compute_halted_max_ms": 76.74,
+      "scrub_complete_p50_ms": 1.178
+    }
+  }
+}

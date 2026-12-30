@@ -1,0 +1,23 @@
+{
+  "spec": "VeriKV.tla (v17)",
+  "parameters": {
+    "num_tenants": 2,
+    "q_max": 2,
+    "max_gen_toks": 2,
+    "max_epoch": 2,
+    "owner_policy_subsets": 4
+  },
+  "distinct_reachable_states": 94275,
+  "total_transitions": 325141,
+  "total_invariant_violations": 0,
+  "invariants": {
+    "SharedCacheNeverDeclassified": "PASS (0 violations)",
+    "OwnerPolicyAlwaysEnforced": "PASS (0 violations)",
+    "NoExposureWithoutDurableWAL": "PASS (0 violations)",
+    "CrashSafeQuotaLeqQmax": "PASS (0 violations)",
+    "TurnTokenCapEnforced": "PASS (0 violations)",
+    "NoStaleEgressToken": "PASS (0 violations)"
+  },
+  "elapsed_seconds": 1.518,
+  "status": "VERIFIED"
+}

@@ -1,0 +1,6 @@
+config,same_t_sys,same_t_der,cross_t_base,cross_t_rd,cross_t_declass,total_auth_hit,strict_hit,approx_hit,eff_prefill_saved
+Clean-Base-Only (Static Pre-Ingest),6.7,15.8,15.8,0.0,0.0,38.3,23.7,52.9,36.2
+Clean-Base-Only (On-Demand Lazy),6.7,15.8,15.8,7.0,0.0,45.3,25.3,65.3,42.2
+"VeriKV-Clean (w/o D_ec, Vetted RD)",6.7,15.8,15.8,6.2,0.0,44.5,25.1,63.9,41.5
+"VeriKV-Full (+RD + D_ec, Ephem. Root)",6.7,15.8,15.8,6.2,3.9,48.4,25.1,71.7,43.5
+VeriKV Strict Only (Dynamic BF16),6.7,13.8,3.2,1.4,0.0,25.1,25.1,0.0,25.1

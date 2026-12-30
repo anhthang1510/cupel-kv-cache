@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv-gpu/
+*.egg-info/
+.pytest_cache/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large model weights & temporary WAL files
+hf_cache/
+models/
+*.safetensors
+*.bin
+*.tmp

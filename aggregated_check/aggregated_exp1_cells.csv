@@ -1,0 +1,7 @@
+model,method,ratio_pct,n_syn,k_syn,n_real,k_real
+Qwen2.5-14B-Instruct,attn_x_v_only,50,500,10,500,12
+Qwen2.5-14B-Instruct,cacheblend,30,500,81,500,97
+Qwen2.5-14B-Instruct,verikv_sleak,15,500,79,500,89
+Qwen2.5-14B-Instruct,verikv_sleak,30,500,26,500,33
+Qwen2.5-14B-Instruct,verikv_sleak,50,1000,15,1000,19
+Qwen2.5-14B-Instruct,verikv_sleak,100,500,0,500,0

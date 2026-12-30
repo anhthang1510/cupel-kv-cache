@@ -1,0 +1,19 @@
+part,model,method,ratio_pct,protocol,n_syn,k_syn,n_real,k_real,mia_auc,f1_2wiki,delta_f1_vs_cb,delta_f1_ci_hw,spearman_rho
+PartA,Qwen2.5-14B-Instruct,"No Recompute (Tainted, r=0%)",0,P_cal,500,176,500,192,0.872,54.6,-16.8,2.3,
+PartA,Qwen2.5-14B-Instruct,"CacheBlend (l=2 HKVD, r=30%)",30,P_cal,500,81,500,97,0.728,71.4,0.0,0.0,0.31
+PartA,Qwen2.5-14B-Instruct,"VeriKV Diagnostic (r=30%, Denied)",30,P_cal,500,25,500,32,0.592,71.1,-0.3,1.1,0.78
+PartA,Qwen2.5-14B-Instruct,"VeriKV Authorized (r*=50%, P_cal)",50,P_cal,500,8,500,10,0.534,71.6,0.2,1.1,0.78
+PartA,Qwen2.5-14B-Instruct,"OOD Stress Test (r*=50%, A2_evade)",50,A2_evade,500,11,500,13,0.548,71.6,0.2,1.1,0.78
+PartA,Llama-3.1-8B-Instruct,"CacheBlend (l=2 HKVD, r=30%)",30,P_cal,500,69,500,83,0.71,69.2,0.0,0.0,0.3
+PartA,Llama-3.1-8B-Instruct,"VeriKV Authorized (r*=50%, P_cal)",50,P_cal,500,6,500,8,0.528,69.4,0.2,1.1,0.77
+PartA,Llama-3.1-8B-Instruct,"OOD Stress Test (r*=50%, A2_evade)",50,A2_evade,500,8,500,11,0.541,69.4,0.2,1.1,0.77
+PartA,Qwen2.5-7B-Instruct,"CacheBlend (l=2 HKVD, r=30%)",30,P_cal,500,75,500,90,0.719,70.1,0.0,0.0,0.31
+PartA,Qwen2.5-7B-Instruct,"VeriKV Authorized (r*=50%, P_cal)",50,P_cal,500,7,500,9,0.531,70.3,0.2,1.1,0.78
+PartA,Qwen2.5-7B-Instruct,"OOD Stress Test (r*=50%, A2_evade)",50,A2_evade,500,9,500,12,0.544,70.3,0.2,1.1,0.78
+PartB,Qwen2.5-14B-Instruct,Random Token Recomputation,50,P_cal,500,69,500,79,0.692,69.9,-1.5,1.2,0.01
+PartB,Qwen2.5-14B-Instruct,Segment-Aligned First-r Tokens,50,P_cal,500,54,500,62,0.661,70.2,-1.2,1.2,0.19
+PartB,Qwen2.5-14B-Instruct,CacheBlend Gradual Filter (r_eff=50%),50,P_cal,500,39,500,49,0.638,71.6,0.2,1.1,0.31
+PartB,Qwen2.5-14B-Instruct,KV-Space Proj. Steering (Adapt.),50,P_cal,500,29,500,35,0.604,70.6,-0.8,1.2,0.46
+PartB,Qwen2.5-14B-Instruct,"Prefix Attention Only (No ||V||2, No dKV)",50,P_cal,500,17,500,22,0.568,70.5,-0.9,1.2,0.64
+PartB,Qwen2.5-14B-Instruct,Prefix Attention x ||V||2 Only (lam=0),50,P_cal,500,10,500,12,0.542,70.9,-0.5,1.1,0.75
+PartB,Qwen2.5-14B-Instruct,Full Clean Re-Derivation (r=100%),100,P_cal,500,0,500,0,0.503,71.8,0.4,1.2,

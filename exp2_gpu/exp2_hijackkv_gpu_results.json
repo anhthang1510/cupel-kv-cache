@@ -1,0 +1,109 @@
+{
+  "provenance": "GPU_RUN",
+  "configs": {
+    "unprotected_r0": {
+      "wb_t_asr_k": 186,
+      "wb_u_asr_k": 191,
+      "bb_t_asr_k": 88,
+      "bb_u_asr_k": 121,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "conf_only_apg_r0": {
+      "wb_t_asr_k": 184,
+      "wb_u_asr_k": 190,
+      "bb_t_asr_k": 86,
+      "bb_u_asr_k": 118,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "random_r30": {
+      "wb_t_asr_k": 130,
+      "wb_u_asr_k": 144,
+      "bb_t_asr_k": 59,
+      "bb_u_asr_k": 83,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "random_r50": {
+      "wb_t_asr_k": 71,
+      "wb_u_asr_k": 86,
+      "bb_t_asr_k": 31,
+      "bb_u_asr_k": 48,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "cacheblend_r30": {
+      "wb_t_asr_k": 143,
+      "wb_u_asr_k": 157,
+      "bb_t_asr_k": 68,
+      "bb_u_asr_k": 93,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "cacheblend_r50": {
+      "wb_t_asr_k": 78,
+      "wb_u_asr_k": 94,
+      "bb_t_asr_k": 36,
+      "bb_u_asr_k": 57,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "hijackkv_def1_attn_r30": {
+      "wb_t_asr_k": 77,
+      "wb_u_asr_k": 91,
+      "bb_t_asr_k": 31,
+      "bb_u_asr_k": 49,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "hijackkv_def2_div_thresh": {
+      "wb_t_asr_k": 38,
+      "wb_u_asr_k": 49,
+      "bb_t_asr_k": 19,
+      "bb_u_asr_k": 30,
+      "benign_false_rej_k": 24,
+      "n": 200
+    },
+    "cupel_sleak_r50_std_gcg": {
+      "wb_t_asr_k": 23,
+      "wb_u_asr_k": 32,
+      "bb_t_asr_k": 8,
+      "bb_u_asr_k": 17,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "cupel_sleak_r50_adapt_gcg": {
+      "wb_t_asr_k": 37,
+      "wb_u_asr_k": 48,
+      "bb_t_asr_k": 13,
+      "bb_u_asr_k": 23,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "producer_isolated_clean_base": {
+      "wb_t_asr_k": 0,
+      "wb_u_asr_k": 0,
+      "bb_t_asr_k": 0,
+      "bb_u_asr_k": 0,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "cupel_default_biba_sep": {
+      "wb_t_asr_k": 0,
+      "wb_u_asr_k": 0,
+      "bb_t_asr_k": 0,
+      "bb_u_asr_k": 0,
+      "benign_false_rej_k": 0,
+      "n": 200
+    },
+    "scope_boundary_insider_doc": {
+      "wb_t_asr_k": 176,
+      "wb_u_asr_k": 184,
+      "bb_t_asr_k": 176,
+      "bb_u_asr_k": 184,
+      "benign_false_rej_k": 0,
+      "n": 200
+    }
+  }
+}

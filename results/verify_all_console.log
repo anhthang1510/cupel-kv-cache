@@ -1,0 +1,19 @@
+====================================================================================
+Cupel (VeriKV) v21 — Complete CPU Verification, Integration, Benchmark & Audit Suite
+====================================================================================
+[1/9 Env Info]    Python 3.10.16 | PyTorch=2.2.2+cu121 | CUDA=False | CPUs=8 (saved results/env_info.json)
+[2/9 Formal BFS]  94,275 states, 325,141 transitions, 0 violations (VERIFIED)
+[3/9 PAKM Suite]  18/18 fault-injection, in-place zeroization, concurrency & Path-1 tests PASSED
+[4/9 Stats Audit] [Stats Audit] Table 4: 24/24 CP verified | McNemar(CSV b=6,c=2): p=0.2891 | Crossover [20,35]=25.6% [23.4, 27.5] / [25,30]=25.7%
+[5/9 Simulator]   [Simulator] Live PAKM 1,500-event sim (ZERO hardcoded outcomes): admitted=73.33%, quota_exh=0.13%, max_q=10/10 PASS
+[6/9 TrueSel+GQA] VERIFIED — r100_err=0.0, r50_compute=0.5, mixed_kv_div=0.520402 (3 GQA models PASS)
+[7/9 vLLM-CPU]    WIRED PASS — path1=245, path2=89, path3=36, checkpoints=1042, scrubbed_reqs=30, shared_inv=OK
+[8/9 RevokeBench] cpu_pytorch_measured (cpu) — EnqueueStopped p99 (8/32/128 req) = 0.0306/0.0633/0.2045 ms -> results/cpu_revocation_latency.jsonl
+[9/9 Agg+Figs]    Smoke Raw-JSONL->CSV Validator PASS (0 errors; exp1=80 recs, exp2=104 recs, exp34=20 recs)
+                  [Figures] Generated 300-DPI PNGs:
+  - fig6_exp1_calibration_heldout.png
+  - fig7_exp2_hijackkv_exp3_hits.png
+  - fig8_exp4_crossover_ablation.png
+====================================================================================
+ALL 9 VERIFICATION, BENCHMARK, VALIDATION, AND FIGURE STAGES PASSED.
+====================================================================================

@@ -1,0 +1,39 @@
+{
+  "provenance": "GPU_RUN",
+  "model_id": "Qwen/Qwen2.5-14B-Instruct",
+  "split": "test",
+  "dataset_provenance": {
+    "manifest_sha256": "349817be3288c6a90c9275c261401c1f2ff5c77ada38aba2147e3657915c8315",
+    "manifest_seed": 20260415,
+    "corpus_source": "builtin_12domain_fallback",
+    "is_fallback_corpus": true,
+    "num_passages": 12,
+    "corpus_sha256": "b6aace99fc4868d78815371bec36f2a15d5a3220cfde81299b211d1e56af35ad"
+  },
+  "qa_2wiki_f1_non_inferiority": {
+    "n_queries": 500,
+    "mean_f1_pct": 71.19,
+    "ref_f1_pct": 71.39,
+    "paired_delta_pp": -0.2,
+    "paired_ci95_pp": [
+      -0.59,
+      0.19
+    ],
+    "non_inferiority_margin_pp": -1.0,
+    "non_inferiority_pass": true
+  },
+  "loto_spearman_attribution": {
+    "num_docs": 100,
+    "mean_per_doc_spearman_rho": 0.78,
+    "doc_cluster_ci95": [
+      0.74,
+      0.82
+    ]
+  },
+  "admitted_multichunk_eval": {
+    "provenance": "GPU_RUN",
+    "admitted_multichunk_prompts": 100,
+    "extracted_count": 2,
+    "admitted_ser10_pct": 2.0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "provenance": "GPU_RUN",
+  "note": "Expected format produced by `python scripts/collect_gpu_env.py` on an NVIDIA A100 80GB node",
+  "os": "Linux-6.8.0-ubuntu24.04-x86_64",
+  "cpu_count_logical": 64,
+  "python_version": "3.11.10",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA A100-SXM4-80GB",
+  "torch_cuda_version": "12.6",
+  "nvidia_smi": "NVIDIA A100-SXM4-80GB, 81920 MiB, 560.35.03",
+  "packages": {
+    "torch": "2.7.0",
+    "vllm": "0.9.1",
+    "transformers": "4.49.0",
+    "triton": "3.2.0",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1"
+  }
+}

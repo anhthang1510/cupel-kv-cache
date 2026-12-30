@@ -1,0 +1,2 @@
+trace_file,num_queries,ttft_p50_ms,ttft_p95_ms,ttft_p99_ms,tpot_mean_ms,mean_effective_compute_frac,path1_blocks,path2_blocks,path3_blocks
+smoke_exp4_inproc_p50_s2026.jsonl,20,550.38,585.07,587.57,38.47,0.5195,27,13,13

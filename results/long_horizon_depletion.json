@@ -1,0 +1,50 @@
+{
+  "provenance": "cpu_discrete_event_simulation",
+  "closed_capacity": 19200,
+  "p_conf_pct": 50,
+  "cupel_clean_asymptote_qps": 1.45,
+  "trajectory": [
+    {
+      "queries": 1500,
+      "window_admitted_share": 0.9981,
+      "cumulative_quota_consumed": 522,
+      "cumulative_capacity_used_pct": 2.72,
+      "est_closed_system_qps_pconf50": 1.54
+    },
+    {
+      "queries": 3000,
+      "window_admitted_share": 0.8605,
+      "cumulative_quota_consumed": 960,
+      "cumulative_capacity_used_pct": 5.0,
+      "est_closed_system_qps_pconf50": 1.527
+    },
+    {
+      "queries": 5000,
+      "window_admitted_share": 0.7396,
+      "cumulative_quota_consumed": 1491,
+      "cumulative_capacity_used_pct": 7.77,
+      "est_closed_system_qps_pconf50": 1.517
+    },
+    {
+      "queries": 10000,
+      "window_admitted_share": 0.6034,
+      "cumulative_quota_consumed": 2556,
+      "cumulative_capacity_used_pct": 13.31,
+      "est_closed_system_qps_pconf50": 1.504
+    },
+    {
+      "queries": 15000,
+      "window_admitted_share": 0.491,
+      "cumulative_quota_consumed": 3427,
+      "cumulative_capacity_used_pct": 17.85,
+      "est_closed_system_qps_pconf50": 1.494
+    },
+    {
+      "queries": 25000,
+      "window_admitted_share": 0.4238,
+      "cumulative_quota_consumed": 4957,
+      "cumulative_capacity_used_pct": 25.82,
+      "est_closed_system_qps_pconf50": 1.488
+    }
+  ]
+}

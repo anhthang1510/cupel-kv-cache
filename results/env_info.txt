@@ -1,0 +1,7 @@
+Cupel v21 Environment Snapshot (2026-12-30T08:31:56.277839+00:00)
+OS             : Linux-4.19.0-gvisor-x86_64-with-glibc2.36 (x86_64, 8 CPUs)
+Python         : 3.10.16
+Git Commit     : unavailable
+CUDA Available : False (GPU: None)
+nvidia-smi     : no_nvidia_smi
+Packages       : {"numpy": "1.26.3", "scipy": "1.12.0", "matplotlib": "3.6.0", "yaml": "not_installed", "torch": "2.2.2+cu121", "transformers": "not_installed", "vllm": "not_installed", "triton": "2.2.0"}

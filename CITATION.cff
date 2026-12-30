@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use Cupel or this artifact package in your research, please cite the accompanying paper."
+title: "Repair Is Not Declassification: Risk-Screened Causal Provenance for Shared LLM KV Caches"
+version: "21.0.0"
+date-released: "2026-12-30"
+license: MIT
+authors:
+  - family-names: "Vo"
+    given-names: "Anh Thang"
+    affiliation: "Faculty of Information Security, Posts and Telecommunications Institute of Technology (PTIT), Hanoi, Vietnam"
+  - family-names: "Nguyen"
+    given-names: "Quoc Anh"
+    affiliation: "Faculty of Information Security, Posts and Telecommunications Institute of Technology (PTIT), Hanoi, Vietnam"
+  - family-names: "Nguyen"
+    given-names: "Nhu Quynh"
+    affiliation: "Faculty of Information Security, Posts and Telecommunications Institute of Technology (PTIT), Hanoi, Vietnam"
+keywords:
+  - KV-cache security
+  - causal provenance
+  - large language models
+  - information flow control
+  - retrieval-augmented generation
+preferred-citation:
+  type: article
+  title: "Repair Is Not Declassification: Risk-Screened Causal Provenance for Shared LLM KV Caches"
+  journal: "Cyber Security and Applications"
+  year: 2026
+  authors:
+    - family-names: "Vo"
+      given-names: "Anh Thang"
+    - family-names: "Nguyen"
+      given-names: "Quoc Anh"
+    - family-names: "Nguyen"
+      given-names: "Nhu Quynh"

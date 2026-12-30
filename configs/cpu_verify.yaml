@@ -1,0 +1,22 @@
+# Cupel (VeriKV) v21 — Fast CPU Verification, Model Checking, Audit & Figure Reproduction Config
+experiment_suite: "Cupel-v21-CPU-Verify"
+seed: 20260415
+
+formal_bfs:
+  num_tenants: 2
+  q_max: 2
+  max_gen_toks: 2
+  max_epoch: 2
+
+pakm_fault_injection:
+  q_max: 10
+  max_gen_toks: 256
+  r_util_pct: 15
+  r_star_pct: 50
+  max_declass_tok_len: 768
+
+stats_audit:
+  bonferroni_m: 24
+  fwer_alpha: 0.05
+  bootstrap_resamples: 20000
+  bootstrap_seed: 42

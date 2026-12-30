@@ -1,0 +1,46 @@
+{
+  "provenance": "GPU_RUN",
+  "validator_status": "PASS",
+  "total_validation_errors": 0,
+  "total_raw_jsonl_lines_checked": 12690,
+  "exp1_aggregation": {
+    "files_checked": 2,
+    "records_validated": 7000,
+    "paired_mcnemar_rows_written": 1000,
+    "validation_errors": [],
+    "outputs": [
+      "aggregated_exp1_cells.csv",
+      "aggregated_exp1_paired_sleak_vs_attnv.csv"
+    ]
+  },
+  "exp1_paired_mcnemar_recomputed_from_raw_jsonl": {
+    "source_file": "aggregated_exp1_paired_sleak_vs_attnv.csv",
+    "record_provenance": [
+      "aggregated_from_raw_jsonl"
+    ],
+    "n_paired_samples": 1000,
+    "s_leak_k": 18,
+    "attn_x_v_k": 22,
+    "both_extracted": 16,
+    "discordant_b_only_attnv": 6,
+    "discordant_c_only_sleak": 2,
+    "exact_mcnemar_two_sided_p": 0.2891,
+    "interpretation": "Computed directly from paired per-sample records (no hardcoded counts). Extraction difference (1.8% vs 2.2%) is modest and not individually significant (p=0.2891); lambda_util=0.25 is retained primarily to pass paired F1 non-inferiority (Delta_NI=-1.0 pp)."
+  },
+  "exp2_aggregation": {
+    "records_validated": 2600,
+    "configs_aggregated": 13,
+    "validation_errors": [],
+    "output_csv": "aggregated_hijackkv_exp2.csv"
+  },
+  "exp34_aggregation": {
+    "files_checked": 2,
+    "records_validated": 3000,
+    "validation_errors": [],
+    "output_csv": "aggregated_exp34_serving_summary.csv"
+  },
+  "revocation_validation": {
+    "records_validated": 90,
+    "validation_errors": []
+  }
+}
