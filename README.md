@@ -65,7 +65,6 @@ Cupel_v22_Artifact_Package/
 ├── requirements.txt                  # Core CPU audit & plotting dependencies
 ├── requirements-gpu.txt              # Pinned A100 80GB BF16 stack (PyTorch 2.7.0, vLLM 0.9.1)
 ├── Dockerfile                        # Container build for the artifact
-├── CITATION.cff                      # Citation metadata
 ├── LICENSE
 ├── configs/
 │   ├── cpu_verify.yaml               # Bounded BFS, fault-injection & bootstrap config
