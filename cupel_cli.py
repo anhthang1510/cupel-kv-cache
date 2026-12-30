@@ -115,8 +115,8 @@ def cmd_revocation_bench() -> None:
 
 
 def cmd_aggregate_smoke() -> None:
-    from verikv.audit.aggregate_gpu_traces import run_smoke_pipeline_validation
-    rep = run_smoke_pipeline_validation(ROOT / "results" / "smoke_dry_run_reference", ROOT / "data" / "dataset_manifest.json")
+    from verikv.audit.aggregate_gpu_traces import pipeline_validation
+    rep = pipeline_validation(ROOT / "results" / "smoke_dry_run_reference", ROOT / "data" / "dataset_manifest.json")
     assert rep["total_validation_errors"] == 0
     print(f"[9/9 Agg+Figs]    Smoke Raw-JSONL->CSV Validator PASS (0 errors; "
           f"exp1={rep['exp1_smoke_aggregation']['records_validated']} recs, "

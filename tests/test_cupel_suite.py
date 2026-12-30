@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from verikv.audit.aggregate_gpu_traces import run_smoke_pipeline_validation, verify_manifest_integrity
+from verikv.audit.aggregate_gpu_traces import pipeline_validation, verify_manifest_integrity
 from verikv.core.lattice_pakm import run_fault_injection_suite
 from verikv.core.s_leak_engine import run_cpu_gqa_verification
 from verikv.experiments.exp1_leakage_calibration import (
@@ -89,7 +89,7 @@ class TestCupelArtifactV21(unittest.TestCase):
         self.assertEqual(len(MULTI_DOMAIN_RUNBOOKS), 8)
 
     def test_08_smoke_raw_jsonl_to_csv_aggregator_pipeline(self):
-        rep = run_smoke_pipeline_validation()
+        rep = pipeline_validation()
         self.assertEqual(rep["total_validation_errors"], 0)
         self.assertEqual(rep["status"], "PASS")
 

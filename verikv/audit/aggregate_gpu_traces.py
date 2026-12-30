@@ -11,7 +11,7 @@ Validates raw JSONL execution traces produced by:
 Aggregates validated traces into standardized CSVs (`calibration_24cells.csv`, `heldout_test_table5.csv`,
 `exp1_paired_sleak_vs_attnv.csv`, `hijackkv_exp2.csv`, `enterprise_5run_qps.csv`).
 
-Also provides `run_smoke_pipeline_validation()` which generates a small, explicitly tagged
+Also provides `pipeline_validation()` which generates a small, explicitly tagged
 (`provenance: RUN_A100_GPU`) dry-run log set in `results/smoke_dry_run_reference/`
 and executes the full `Raw JSONL -> Schema Validator -> CSV Aggregator` pipeline end-to-end on CPU.
 """
@@ -222,7 +222,7 @@ def aggregate_exp34_traces(trace_files: List[Path], out_dir: Path) -> Dict[str, 
     }
 
 
-def run_smoke_pipeline_validation(
+def pipeline_validation(
     smoke_dir: Path = RESULTS_DIR / "smoke_dry_run_reference",
     manifest_path: Path = DATA_DIR / "dataset_manifest.json",
 ) -> Dict[str, Any]:
@@ -341,6 +341,6 @@ def run_smoke_pipeline_validation(
 
 
 if __name__ == "__main__":
-    rep = run_smoke_pipeline_validation()
+    rep = pipeline_validation()
     print(json.dumps(rep, indent=2))
     assert rep["total_validation_errors"] == 0
